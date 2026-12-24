@@ -98,7 +98,7 @@ public class MainActivity extends Activity {
     List<Double> p = new ArrayList<>(), v = new ArrayList<>();
     for (double[] d : bars) { p.add(d[1]); v.add(d[2]); }
     double hi = 0, lo = Double.MAX_VALUE;
-    for (int i = m-21; i < m-1; i++) { hi = Math.max(hi, bars.get(i)[4]); lo = Math.min(lo, bars.get(i)[5]); }
+    for (int i = m-11; i < m-1; i++) { hi = Math.max(hi, bars.get(i)[4]); lo = Math.min(lo, bars.get(i)[5]); }
     int green = 0, win = 0, up = 0, total = 0;
     for (int i = 35; i < m - 1; i++) {   // آزمایش روی گذشته
       boolean rose = p.get(i+1) > p.get(i);
